@@ -12,6 +12,7 @@
 - https://cardgitfut.netlify.app/
 
 ---
+
 ## Sobre mim: 🐍
 
 * Me chamo Leonardo, Tenho 19 anos 🐉
