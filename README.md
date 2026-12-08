@@ -5,14 +5,6 @@
 
 ---
 
-## Projetos funcionando:
-
-- https://teladebloqueioweb.netlify.app/
-- https://contadordepartidasdetruco.netlify.app/
-- https://cardgitfut.netlify.app/
-
----
-
 ## Sobre mim: 🐍
 
 * Me chamo Leonardo, Tenho 19 anos 🐉
@@ -21,6 +13,15 @@
 * Atualmente,eu trabalho com testes de software na COTRIEL. 🐉
 
 ---
+
+## Projetos funcionando:
+
+- https://teladebloqueioweb.netlify.app/
+- https://contadordepartidasdetruco.netlify.app/
+- https://cardgitfut.netlify.app/
+
+---
+
 
 # Onde eu moro: 🐍
 
