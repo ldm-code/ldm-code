@@ -11,7 +11,7 @@
 * Me chamo Leonardo, Tenho 19 anos 🐉
 * Estou estudando Análise e Desenvolvimento de Sistemas na faculdade Ideau de Passo Fundo 🐉
 * Tenho interesse por backend e testes de software automatizados 🐉
-* Atualmente,eu trabalho com testes de software na COTRIEL. 🐉
+* Atualmente, eu trabalho com testes de software na COTRIEL. 🐉
 
 ---
 
